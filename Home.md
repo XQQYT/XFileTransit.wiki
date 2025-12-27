@@ -2,7 +2,7 @@
 
 ## 快速开始
 
-[编译环境搭建视频](https://b23.tv/YJRrY3s)
+[windows编译环境搭建视频](https://b23.tv/YJRrY3s)
 
 以下分别是Windows和Linux下环境搭建的教程
 
