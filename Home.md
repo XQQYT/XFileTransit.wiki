@@ -34,10 +34,12 @@ cd XFileTransit
 ### 3.修改工具链文件
 打开项目根目录中的mingw-toolchain.cmake
 修改以下变量的路径为你刚才安装Qt的路径， 若你的路径设置的就是D:\Qt6.8则不需要修改
+
 <img width="607" height="357" alt="image" src="https://github.com/user-attachments/assets/ce97c0f1-3394-4bf8-995e-f6efce654e62" />
 
 打开根目录下src/source/driver/CMakeLists.txt
 修改以下路径为你刚才安装openssl的路径,若你安装openSSL使用的默认路径，即C:\Program Files\OpenSSL-Win64则不需要修改
+
 <img width="726" height="685" alt="image" src="https://github.com/user-attachments/assets/eecd9a14-08d6-412f-9341-ab3396d98060" />
 
 ### 4.重命名mingw32-make为make
