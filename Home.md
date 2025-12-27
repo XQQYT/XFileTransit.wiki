@@ -9,7 +9,7 @@
 ### 1.下载必要软件包
 
 1. [git](https://git-scm.com/install/windows)
-2. [Qt](https://www.qt.io/)
+2. [Qt6.8.3](https://www.qt.io/)
 3. [openSSL](https://slproweb.com/products/Win32OpenSSL.html)
 4. [vscode](https://code.visualstudio.com/)(可选)
 
