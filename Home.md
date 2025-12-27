@@ -12,6 +12,8 @@
 2. [Qt](https://www.qt.io/)
 3. [openSSL](https://slproweb.com/products/Win32OpenSSL.html)
 4. [vscode](https://code.visualstudio.com/)(可选)
+<img width="846" height="570" alt="image" src="https://github.com/user-attachments/assets/7c74d66e-b8a4-4dd0-82a9-0aab6a956a18" />
+
 
 ### 2.下载代码
 ```bash
