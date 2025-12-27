@@ -55,3 +55,7 @@ cd XFileTransit
 后续编译只需进入到对应的build目录中，执行make即可
 
 
+
+
+## Linux环境搭建教程
+
