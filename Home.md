@@ -16,4 +16,6 @@
 ### 2.下载代码
 ```bash
 git clone https://github.com/XQQYT/XFileTransit.git
+//进入项目目录
+cd XFileTransit
 ```
