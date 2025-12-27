@@ -55,7 +55,29 @@ cd XFileTransit
 后续编译只需进入到对应的build目录中，执行make即可
 
 
-
-
 ## Linux环境搭建教程
+### 1.安装必要软件包
+打开终端
+```bash
+sudo apt-get install gcc g++ cmake
+```
+安装Qt6.8.3，参考上方Window中Qt的安装，路径自己选择，但需记住自己的Qt安装路径
+说明:选择自定义安装->选择Qt6.8.3下的MinGW 13.1.0 64-bit即可
+
+### 2.修改构建脚本路径
+进入到项目根目录，打开buildLinux.sh，修改以下路径为你的Qt安装路径，选到gcc目录为止
+<img width="542" height="580" alt="image" src="https://github.com/user-attachments/assets/9dfa99fd-a710-4d1f-a98c-e1d215c32112" />
+
+### 3.运行构建脚本
+打开终端，或在vscode中打开终端
+```bash
+bash buildLinux.sh
+```
+
+### 4.输出路径
+构建脚本将输出到项目根目录中的build-Window-Debug和build-Window-Release中
+后续编译只需进入到对应的build目录中，执行make即可
+
+## 若使用vscode进行开发
+头文件包含路径为
 
