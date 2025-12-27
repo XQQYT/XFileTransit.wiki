@@ -4,6 +4,8 @@
 
 [编译环境搭建视频](https://b23.tv/YJRrY3s)
 
+以下分别是Windows和Linux下环境搭建的教程
+
 ## windows环境搭建教程
 
 ### 1.下载必要软件包
